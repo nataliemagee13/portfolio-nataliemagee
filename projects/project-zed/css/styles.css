@@ -1,18 +1,16 @@
-@import url("https://fonts.googleapis.com/css2?family=Caveat:wght@500;600&family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap");
-
 * {
   box-sizing: border-box;
 }
 
 html {
-  font-family: "DM Sans", sans-serif;
+  font-family: var(--sans);
 }
 
 .back-link {
   display: inline-block;
   margin-bottom: 1rem;
   color: #79503f;
-  font-family: Georgia, "Times New Roman", serif;
+  font-family: var(--display);
   font-size: 0.95rem;
   letter-spacing: 0.04em;
   text-decoration: none;
@@ -213,7 +211,7 @@ main::after {
 
 h1,
 h2 {
-  font-family: "Playfair Display", Georgia, serif;
+  font-family: var(--display);
 }
 
 h1 {
@@ -224,7 +222,7 @@ h1 {
 
 .subtitle {
   color: var(--muted);
-  font-family: "Caveat", cursive;
+  font-family: var(--display);
   font-size: 1.45rem;
   margin: 0 auto 36px;
   max-width: 330px;
@@ -358,7 +356,7 @@ button:active {
 
 .album-line {
   color: var(--muted);
-  font-family: "Caveat", cursive;
+  font-family: var(--display);
   font-size: 1.3rem;
   margin: 7px 0;
 }
@@ -441,7 +439,7 @@ button:disabled:hover {
 
 #favorites-empty {
   color: var(--muted);
-  font-family: "Caveat", cursive;
+  font-family: var(--display);
   font-size: 1.25rem;
   margin: 0;
   text-align: center;
@@ -449,7 +447,7 @@ button:disabled:hover {
 
 .era-stat {
   color: var(--accent-dark);
-  font-family: "Caveat", cursive;
+  font-family: var(--display);
   font-size: 1.35rem;
   font-weight: 600;
   margin: 14px 0 0;

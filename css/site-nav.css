@@ -1,3 +1,10 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,400;1,500&family=DM+Sans:wght@400;500;600;700&display=swap');
+
+:root {
+    --display: 'Cormorant Garamond', Georgia, serif;
+    --sans: 'DM Sans', Arial, sans-serif;
+}
+
 .portfolio-header {
     display: flex;
     align-items: center;
@@ -8,12 +15,12 @@
     padding: 1rem 0;
     border-bottom: 1px solid rgba(121, 80, 63, .28);
     color: #79503f;
-    font-family: 'DM Sans', Arial, sans-serif;
+    font-family: var(--sans);
 }
 .portfolio-header .wordmark {
     flex: 0 0 auto;
     color: #79503f;
-    font-family: 'Cormorant Garamond', Georgia, serif;
+    font-family: var(--display);
     font-size: 1.65rem;
     text-decoration: none;
 }
