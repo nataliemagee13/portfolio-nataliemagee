@@ -253,7 +253,7 @@ h1 em, h2 em { font-weight: 300; }
 .featured-copy p:last-child { margin-bottom: 0; }
 .featured-phone-row, .featured-laptop-row { display: flex; justify-content: center; gap: clamp(.75rem, 2vw, 1.5rem); }
 .featured-phone-row figure, .featured-laptop-row figure { margin: 0; text-align: center; }
-.featured-phone { width: clamp(5rem, 13vw, 9rem); padding: .3rem; border: .35rem solid #222; border-radius: 1.2rem; background: #222; }
+.featured-phone { width: clamp(5rem, 13vw, 9rem); padding: .3rem; border: .35rem solid var(--espresso); border-radius: 1.2rem; background: var(--espresso); }
 .featured-phone img { width: 100%; aspect-ratio: 9 / 18; border-radius: .6rem; object-fit: cover; }
 .featured-media figcaption, .featured-tags { display: flex; flex-wrap: wrap; justify-content: center; gap: .5rem; margin-top: 1rem; }
 .featured-media figcaption, .featured-tags span, .featured-laptop-row figcaption a, .featured-actions a { padding: .45rem .8rem; border-radius: 999px; background: var(--powder); color: var(--espresso); font-size: .64rem; font-weight: 600; letter-spacing: .04em; text-decoration: none; }

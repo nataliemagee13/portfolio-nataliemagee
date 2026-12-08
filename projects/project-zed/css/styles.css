@@ -181,25 +181,6 @@ main {
   animation-delay: 270ms;
 }
 
-main::before,
-main::after {
-  color: var(--accent);
-  font-size: 1.25rem;
-  position: absolute;
-}
-
-main::before {
-  content: "✦";
-  right: 12%;
-  top: 9%;
-}
-
-main::after {
-  bottom: 7%;
-  content: "♡";
-  left: 10%;
-}
-
 .eyebrow,
 .result-kicker {
   color: var(--accent-dark);
@@ -326,14 +307,13 @@ button:active {
 }
 
 #result::before {
-  color: var(--accent);
-  content: "✦  ✦  ✦";
-  font-size: 0.8rem;
+  background: var(--card-accent);
+  content: "";
+  height: 3px;
   left: 0;
-  letter-spacing: 0.45em;
   position: absolute;
-  right: -0.45em;
-  top: 9px;
+  right: 0;
+  top: 0;
 }
 
 #result h2 {

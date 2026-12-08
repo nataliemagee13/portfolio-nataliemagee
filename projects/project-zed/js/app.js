@@ -77,7 +77,7 @@ function updateEraStat() {
 		return hasMoreFavorites || isMostRecentTie ? album : currentAlbum;
 	});
 
-	eraStat.textContent = `You're in your ${eraAlbum} era ✨`;
+	eraStat.textContent = `You're in your ${eraAlbum} era.`;
 	eraStat.hidden = false;
 }
 
@@ -177,7 +177,7 @@ async function shareSong() {
 		return;
 	}
 
-	const shareText = `Today's Swiftie song: ${currentSong.title} (${currentSong.album}) 🫶 found on Swiftie Song Finder`;
+	const shareText = `Today's Swiftie song: ${currentSong.title} (${currentSong.album}). Found on Swiftie Song Finder.`;
 
 	try {
 		if (!navigator.clipboard || typeof navigator.clipboard.writeText !== "function") {
@@ -185,7 +185,7 @@ async function shareSong() {
 		}
 
 		await navigator.clipboard.writeText(shareText);
-		message.textContent = "Copied! Go share it ✨";
+		message.textContent = "Copied. Ready to share.";
 		shareHint.textContent = "Copied! Ready to paste and share.";
 	} catch (error) {
 		message.textContent = "Couldn't copy. Try selecting the song name instead.";

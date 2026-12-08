@@ -42,7 +42,7 @@ console.log(typeof myFavorite.dateAdded);
 console.log(myFavorite.name + " - " + myFavorite.rating + "/" + maxRating + " stars");
 
 console.log(myFavorite.name + " - " + myFavorite.rating + "/5");
-console.log("⭐".repeat(myFavorite.rating) + " " + myFavorite.name);
+console.log(myFavorite.rating + "/5 stars " + myFavorite.name);
 
 // my second favorite is a food spot
 const secondFavorite = {
@@ -70,8 +70,8 @@ console.log(currentRating);
 
 // maxRating = 4; this would cause an error because maxRating is a const
 
-console.log("⭐".repeat(myFavorite.rating) + " " + myFavorite.name + " (" + myFavorite.category + ") - try the " + myFavorite.favoriteItem);
-console.log("⭐".repeat(secondFavorite.rating) + " " + secondFavorite.name + " (" + secondFavorite.category + ") - try the " + secondFavorite.favoriteItem);
+console.log(myFavorite.rating + "/5 stars " + myFavorite.name + " (" + myFavorite.category + ") - try the " + myFavorite.favoriteItem);
+console.log(secondFavorite.rating + "/5 stars " + secondFavorite.name + " (" + secondFavorite.category + ") - try the " + secondFavorite.favoriteItem);
 // ---------- LAB 13 ----------
 
 // functions: write it once, use it whenever
@@ -173,12 +173,12 @@ function searchFavorites() {
 
     filtered.forEach(function(favorite) {
         const index = favorites.indexOf(favorite);
-        const stars = '⭐'.repeat(favorite.rating);
+        const ratingLabel = `${favorite.rating}/5 stars`;
         favoritesList.innerHTML += `
             <div class="favorite-card">
                 <h3>${favorite.name}</h3>
                 <span class="favorite-category">${favorite.category}</span>
-                <div class="favorite-rating">${stars} (${favorite.rating}/5)</div>
+                <div class="favorite-rating">${ratingLabel}</div>
                 <p class="favorite-notes">${favorite.notes}</p>
                 <p class="favorite-item">Go-to: ${favorite.favoriteItem}</p>
                 <p class="favorite-date">Added: ${favorite.dateAdded}</p>

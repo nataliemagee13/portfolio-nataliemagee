@@ -89,30 +89,30 @@ function loadWeather() {
 
     function getWeatherDescription(weatherCode) {
         const descriptions = {
-            0: ['Clear', '☀️'],
-            1: ['Mostly clear', '🌤️'],
-            2: ['Partly cloudy', '⛅'],
-            3: ['Overcast', '☁️'],
-            45: ['Foggy', '🌫️'],
-            48: ['Foggy', '🌫️'],
-            51: ['Light drizzle', '🌦️'],
-            53: ['Drizzle', '🌦️'],
-            55: ['Heavy drizzle', '🌧️'],
-            61: ['Light rain', '🌦️'],
-            63: ['Rain', '🌧️'],
-            65: ['Heavy rain', '🌧️'],
-            71: ['Light snow', '🌨️'],
-            73: ['Snow', '❄️'],
-            75: ['Heavy snow', '❄️'],
-            80: ['Rain showers', '🌦️'],
-            81: ['Rain showers', '🌧️'],
-            82: ['Heavy rain showers', '🌧️'],
-            95: ['Thunderstorm', '⛈️'],
-            96: ['Thunderstorms', '⛈️'],
-            99: ['Thunderstorms', '⛈️']
+            0: ['Clear', 'CLEAR'],
+            1: ['Mostly clear', 'CLEAR'],
+            2: ['Partly cloudy', 'CLOUDS'],
+            3: ['Overcast', 'CLOUDS'],
+            45: ['Foggy', 'FOG'],
+            48: ['Foggy', 'FOG'],
+            51: ['Light drizzle', 'RAIN'],
+            53: ['Drizzle', 'RAIN'],
+            55: ['Heavy drizzle', 'RAIN'],
+            61: ['Light rain', 'RAIN'],
+            63: ['Rain', 'RAIN'],
+            65: ['Heavy rain', 'RAIN'],
+            71: ['Light snow', 'SNOW'],
+            73: ['Snow', 'SNOW'],
+            75: ['Heavy snow', 'SNOW'],
+            80: ['Rain showers', 'RAIN'],
+            81: ['Rain showers', 'RAIN'],
+            82: ['Heavy rain showers', 'RAIN'],
+            95: ['Thunderstorm', 'STORM'],
+            96: ['Thunderstorms', 'STORM'],
+            99: ['Thunderstorms', 'STORM']
         };
 
-        return descriptions[weatherCode] || ['Current conditions', '🌡️'];
+        return descriptions[weatherCode] || ['Current conditions', 'NOW'];
     }
 
     function formatLiveWeather(data) {
