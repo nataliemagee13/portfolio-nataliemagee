@@ -25,7 +25,7 @@ img {
 .back-link {
     display: inline-block;
     margin-bottom: 1rem;
-    color: #79503f;
+    color: var(--espresso);
     font-family: var(--display);
     font-size: 0.95rem;
     letter-spacing: 0.04em;
@@ -34,7 +34,7 @@ img {
 
 .back-link:hover,
 .back-link:focus-visible {
-    color: #b78c74;
+    color: var(--cherry);
 }
 
 button,

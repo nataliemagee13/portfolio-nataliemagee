@@ -1,15 +1,13 @@
-@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,400;1,500&family=DM+Sans:wght@400;500;600&display=swap');
-
 :root {
-    --ivory: #f0ebe5;
-    --beige: #e5ddd5;
-    --chocolate: #79503f;
-    --taupe: #a38c7c;
-    --terracotta: #b78c74;
-    --off-white: #faf8f5;
-    --hairline: rgba(121, 80, 63, 0.28);
-    --display: 'Cormorant Garamond', Georgia, serif;
-    --sans: 'DM Sans', Arial, sans-serif;
+    --ivory: var(--paper);
+    --beige: var(--butter);
+    --chocolate: var(--espresso);
+    --taupe: var(--espresso);
+    --terracotta: var(--cherry);
+    --off-white: var(--paper);
+    --hairline: rgba(56, 41, 31, .3);
+    --display: var(--font-display);
+    --sans: var(--font-body);
     --page-width: 86rem;
     --gutter: clamp(1.25rem, 4vw, 4.5rem);
 }
@@ -258,12 +256,12 @@ h1 em, h2 em { font-weight: 300; }
 .featured-phone { width: clamp(5rem, 13vw, 9rem); padding: .3rem; border: .35rem solid #222; border-radius: 1.2rem; background: #222; }
 .featured-phone img { width: 100%; aspect-ratio: 9 / 18; border-radius: .6rem; object-fit: cover; }
 .featured-media figcaption, .featured-tags { display: flex; flex-wrap: wrap; justify-content: center; gap: .5rem; margin-top: 1rem; }
-.featured-media figcaption, .featured-tags span, .featured-laptop-row figcaption a, .featured-actions a { padding: .45rem .8rem; border-radius: 999px; background: #b0b4d5; color: #3a2e2a; font-size: .64rem; font-weight: 600; letter-spacing: .04em; text-decoration: none; }
-.featured-monitor, .featured-laptop { position: relative; padding: .35rem; border: .45rem solid #242424; border-radius: .65rem; background: #242424; }
-.featured-monitor::after { position: absolute; top: 100%; left: 50%; width: 25%; height: 1.8rem; background: #b6b3b0; content: ''; transform: translateX(-50%); }
+.featured-media figcaption, .featured-tags span, .featured-laptop-row figcaption a, .featured-actions a { padding: .45rem .8rem; border-radius: 999px; background: var(--powder); color: var(--espresso); font-size: .64rem; font-weight: 600; letter-spacing: .04em; text-decoration: none; }
+.featured-monitor, .featured-laptop { position: relative; padding: .35rem; border: .45rem solid var(--espresso); border-radius: .65rem; background: var(--espresso); }
+.featured-monitor::after { position: absolute; top: 100%; left: 50%; width: 25%; height: 1.8rem; background: var(--butter); content: ''; transform: translateX(-50%); }
 .featured-monitor img { width: 100%; aspect-ratio: 16 / 10; object-fit: cover; }
 .featured-laptop { width: clamp(9rem, 28vw, 20rem); border-width: .35rem; }
-.featured-laptop::after { position: absolute; right: -8%; bottom: -1rem; left: -8%; height: .8rem; border-radius: 0 0 .5rem .5rem; background: #c4c0bd; content: ''; }
+.featured-laptop::after { position: absolute; right: -8%; bottom: -1rem; left: -8%; height: .8rem; border-radius: 0 0 .5rem .5rem; background: var(--powder); content: ''; }
 .featured-laptop img { width: 100%; aspect-ratio: 16 / 10; object-fit: cover; }
 .featured-single-laptop { max-width: 32rem; margin: 0 auto 2rem; }
 .featured-polaroid { max-width: 23rem; margin: auto; padding: 1rem 1rem 2rem; border: 1px solid var(--hairline); background: var(--off-white); }

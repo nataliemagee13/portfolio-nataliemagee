@@ -9,7 +9,7 @@ html {
 .back-link {
   display: inline-block;
   margin-bottom: 1rem;
-  color: #79503f;
+  color: var(--espresso);
   font-family: var(--display);
   font-size: 0.95rem;
   letter-spacing: 0.04em;
@@ -18,7 +18,7 @@ html {
 
 .back-link:hover,
 .back-link:focus-visible {
-  color: #b78c74;
+  color: var(--cherry);
 }
 
 :root {
@@ -222,7 +222,7 @@ h1 {
 
 .subtitle {
   color: var(--muted);
-  font-family: var(--display);
+  font-family: var(--script);
   font-size: 1.45rem;
   margin: 0 auto 36px;
   max-width: 330px;
@@ -356,7 +356,7 @@ button:active {
 
 .album-line {
   color: var(--muted);
-  font-family: var(--display);
+  font-family: var(--script);
   font-size: 1.3rem;
   margin: 7px 0;
 }
@@ -439,7 +439,7 @@ button:disabled:hover {
 
 #favorites-empty {
   color: var(--muted);
-  font-family: var(--display);
+  font-family: var(--script);
   font-size: 1.25rem;
   margin: 0;
   text-align: center;
@@ -447,7 +447,7 @@ button:disabled:hover {
 
 .era-stat {
   color: var(--accent-dark);
-  font-family: var(--display);
+  font-family: var(--script);
   font-size: 1.35rem;
   font-weight: 600;
   margin: 14px 0 0;

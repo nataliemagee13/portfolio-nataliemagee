@@ -1,7 +1,16 @@
-@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,400;1,500&family=DM+Sans:wght@400;500;600;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@700;800&family=Caveat:wght@500;600&family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500;1,600&family=DM+Sans:wght@400;500;600;700&display=swap');
 
 :root {
-    --display: 'Cormorant Garamond', Georgia, serif;
+    --paper: #F7F3E9;
+    --espresso: #38291F;
+    --cherry: #782D30;
+    --butter: #EDE89E;
+    --powder: #BFCFD5;
+    --pink: #DCA6B5;
+    --olive: #B3B544;
+    --display: 'Bricolage Grotesque', 'Arial Black', sans-serif;
+    --editorial: 'Cormorant Garamond', Georgia, serif;
+    --script: 'Caveat', cursive;
     --sans: 'DM Sans', Arial, sans-serif;
 }
 
@@ -13,18 +22,18 @@
     width: min(100%, 86rem);
     margin: 0 auto 1.5rem;
     padding: 1rem 0;
-    border-bottom: 1px solid rgba(121, 80, 63, .28);
-    color: #79503f;
+    border-bottom: 1px solid rgba(56, 41, 31, .3);
+    color: var(--espresso);
     font-family: var(--sans);
 }
 .portfolio-header .wordmark {
     flex: 0 0 auto;
-    color: #79503f;
+    color: var(--cherry);
     font-family: var(--display);
     font-size: 1.65rem;
     text-decoration: none;
 }
-.portfolio-header .wordmark span { color: #b78c74; }
+.portfolio-header .wordmark span { color: var(--olive); }
 .portfolio-nav {
     display: flex;
     flex-wrap: wrap;
@@ -32,15 +41,15 @@
     gap: .75rem 1.5rem;
 }
 .portfolio-nav a {
-    color: #79503f;
+    color: var(--espresso);
     font-size: .7rem;
     letter-spacing: .1em;
     text-decoration: none;
     text-transform: uppercase;
 }
 .portfolio-nav a:hover,
-.portfolio-nav a[aria-current="page"] { color: #b78c74; }
-.portfolio-header a:focus-visible { outline: 2px solid #79503f; outline-offset: 4px; }
+.portfolio-nav a[aria-current="page"] { color: var(--cherry); }
+.portfolio-header a:focus-visible { outline: 2px solid var(--cherry); outline-offset: 4px; }
 @media (max-width: 560px) {
     .portfolio-header { align-items: flex-start; flex-direction: column; gap: .7rem; }
     .portfolio-nav { justify-content: flex-start; gap: .65rem 1rem; }

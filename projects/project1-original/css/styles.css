@@ -240,7 +240,7 @@ aside {
 .back-link {
     display: inline-block;
     margin-bottom: var(--space-md);
-    color: #79503f;
+    color: var(--espresso);
     font-family: var(--display);
     font-size: 0.95rem;
     letter-spacing: 0.04em;
@@ -249,7 +249,7 @@ aside {
 
 .back-link:hover,
 .back-link:focus-visible {
-    color: #b78c74;
+    color: var(--cherry);
 }
 
 .about-text {
