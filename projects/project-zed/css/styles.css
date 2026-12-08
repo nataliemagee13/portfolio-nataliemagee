@@ -23,14 +23,13 @@ html {
 
 :root {
   --background: #F7F3E9;
-  --stripe: rgba(237, 232, 158, .3);
   --surface: #F7F3E9;
-  --surface-soft: #EDE89E;
+  --surface-soft: #BFCFD5;
   --ink: #38291F;
   --muted: #782D30;
-  --accent: #DCA6B5;
+  --accent: #782D30;
   --accent-dark: #782D30;
-  --accent-soft: #EDE89E;
+  --accent-soft: #BFCFD5;
   --outline: #38291F;
   --shadow: rgba(56, 41, 31, .18);
   --card-accent: #B3B544;
@@ -50,9 +49,8 @@ body {
 }
 
 body[data-mood="happy"] {
-  --background: #EDE89E;
-  --stripe: rgba(220, 166, 181, .28);
-  --accent: #DCA6B5;
+  --background: #F7F3E9;
+  --accent: #782D30;
   --accent-dark: #782D30;
   --accent-soft: #F7F3E9;
   --outline: #38291F;
@@ -61,17 +59,15 @@ body[data-mood="happy"] {
 
 body[data-mood="sad"] {
   --background: #BFCFD5;
-  --stripe: rgba(247, 243, 233, .24);
   --accent: #782D30;
   --accent-dark: #38291F;
-  --accent-soft: #EDE89E;
+  --accent-soft: #F7F3E9;
   --outline: #38291F;
   --card-accent: #B3B544;
 }
 
 body[data-mood="hype"] {
   --background: #DCA6B5;
-  --stripe: rgba(247, 243, 233, .24);
   --accent: #782D30;
   --accent-dark: #38291F;
   --accent-soft: #BFCFD5;
@@ -80,8 +76,7 @@ body[data-mood="hype"] {
 }
 
 body[data-mood="love"] {
-  --background: #DCA6B5;
-  --stripe: rgba(237, 232, 158, .3);
+  --background: #F7F3E9;
   --accent: #782D30;
   --accent-dark: #38291F;
   --accent-soft: #F7F3E9;
@@ -90,8 +85,20 @@ body[data-mood="love"] {
 }
 
 body[data-mood="nostalgic"] {
-  --background: #EDE89E;
-  --stripe: rgba(191, 207, 213, .32);
+  --background: #BFCFD5;
+  --accent: #782D30;
+  --accent-dark: #38291F;
+  --accent-soft: #DCA6B5;
+  --outline: #38291F;
+  --card-accent: #B3B544;
+}
+
+body[data-mood="revenge"] {
+  --background: #F7F3E9;
+  --ink: #38291F;
+  --muted: #782D30;
+  --surface: #F7F3E9;
+  --surface-soft: #DCA6B5;
   --accent: #782D30;
   --accent-dark: #38291F;
   --accent-soft: #BFCFD5;
@@ -99,25 +106,11 @@ body[data-mood="nostalgic"] {
   --card-accent: #B3B544;
 }
 
-body[data-mood="revenge"] {
-  --background: #782D30;
-  --stripe: rgba(247, 243, 233, .18);
-  --ink: #F7F3E9;
-  --muted: #EDE89E;
-  --surface: #F7F3E9;
-  --surface-soft: #DCA6B5;
-  --accent: #DCA6B5;
-  --accent-dark: #38291F;
-  --accent-soft: #EDE89E;
-  --outline: #F7F3E9;
-  --card-accent: #B3B544;
-}
-
 main {
   background: var(--surface);
-  border: 1px solid rgba(255, 255, 255, 0.8);
-  border-radius: 28px;
-  box-shadow: 0 20px 55px var(--shadow);
+  border: 1px solid rgba(56, 41, 31, .3);
+  border-radius: 2px;
+  box-shadow: 0 3px 0 var(--shadow);
   max-width: 620px;
   padding: 52px clamp(24px, 7vw, 72px) 58px;
   position: relative;

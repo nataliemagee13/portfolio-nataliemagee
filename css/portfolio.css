@@ -1,6 +1,6 @@
 :root {
     --ivory: var(--paper);
-    --beige: var(--butter);
+    --beige: var(--powder);
     --chocolate: var(--espresso);
     --taupe: var(--espresso);
     --terracotta: var(--cherry);
@@ -258,7 +258,7 @@ h1 em, h2 em { font-weight: 300; }
 .featured-media figcaption, .featured-tags { display: flex; flex-wrap: wrap; justify-content: center; gap: .5rem; margin-top: 1rem; }
 .featured-media figcaption, .featured-tags span, .featured-laptop-row figcaption a, .featured-actions a { padding: .45rem .8rem; border-radius: 999px; background: var(--powder); color: var(--espresso); font-size: .64rem; font-weight: 600; letter-spacing: .04em; text-decoration: none; }
 .featured-monitor, .featured-laptop { position: relative; padding: .35rem; border: .45rem solid var(--espresso); border-radius: .65rem; background: var(--espresso); }
-.featured-monitor::after { position: absolute; top: 100%; left: 50%; width: 25%; height: 1.8rem; background: var(--butter); content: ''; transform: translateX(-50%); }
+.featured-monitor::after { position: absolute; top: 100%; left: 50%; width: 25%; height: 1.8rem; background: var(--powder); content: ''; transform: translateX(-50%); }
 .featured-monitor img { width: 100%; aspect-ratio: 16 / 10; object-fit: cover; }
 .featured-laptop { width: clamp(9rem, 28vw, 20rem); border-width: .35rem; }
 .featured-laptop::after { position: absolute; right: -8%; bottom: -1rem; left: -8%; height: .8rem; border-radius: 0 0 .5rem .5rem; background: var(--powder); content: ''; }

@@ -47,7 +47,7 @@ textarea {
 /* 02. DESIGN TOKENS */
 :root {
     --background: #F7F3E9;
-    --paper: #EDE89E;
+    --paper: #F7F3E9;
     --ink: #38291F;
     --muted: #782D30;
     --blue: #BFCFD5;

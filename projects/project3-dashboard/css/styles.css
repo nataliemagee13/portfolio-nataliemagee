@@ -48,7 +48,7 @@ textarea {
 :root {
     --color-bg: #F7F3E9;
     --color-surface: #F7F3E9;
-    --color-surface-alt: #EDE89E;
+    --color-surface-alt: #BFCFD5;
     --color-text: #38291F;
     --color-muted: #782D30;
     --color-border: rgba(56, 41, 31, .3);
@@ -82,7 +82,7 @@ body.theme-dark {
     --color-muted: #BFCFD5;
     --color-border: rgba(247, 243, 233, .35);
     --color-accent: #DCA6B5;
-    --color-accent-strong: #EDE89E;
+    --color-accent-strong: #F7F3E9;
     --color-danger: #DCA6B5;
     --shadow-sm: 0 2px 8px rgba(0, 0, 0, .2);
 }
