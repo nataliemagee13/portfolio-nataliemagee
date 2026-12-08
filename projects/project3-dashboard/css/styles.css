@@ -46,16 +46,16 @@ textarea {
 
 /* 02. DESIGN TOKENS */
 :root {
-    --color-bg: #ffdfbd;
-    --color-surface: #fffaf2;
-    --color-surface-alt: #d8f4f1;
-    --color-text: #164b59;
-    --color-muted: #50747b;
-    --color-border: #efb48b;
-    --color-accent: #20aec0;
-    --color-accent-strong: #168998;
-    --color-danger: #d95e42;
-    --shadow-sm: 3px 3px 0 #ebe6dc;
+    --color-bg: #F7F3E9;
+    --color-surface: #F7F3E9;
+    --color-surface-alt: #EDE89E;
+    --color-text: #38291F;
+    --color-muted: #782D30;
+    --color-border: rgba(56, 41, 31, .3);
+    --color-accent: #782D30;
+    --color-accent-strong: #38291F;
+    --color-danger: #782D30;
+    --shadow-sm: 3px 3px 0 rgba(56, 41, 31, .18);
 
     --space-xs: 0.375rem;
     --space-sm: 0.625rem;
@@ -75,16 +75,16 @@ textarea {
 }
 
 body.theme-dark {
-    --color-bg: #141a26;
-    --color-surface: #1f2937;
-    --color-surface-alt: #273142;
-    --color-text: #f7fafc;
-    --color-muted: #a9b4c4;
-    --color-border: #2c3648;
-    --color-accent: #c9a9f0;
-    --color-accent-strong: #e2d1f7;
-    --color-danger: #f97066;
-    --shadow-sm: 0 2px 8px rgba(0, 0, 0, .3);
+    --color-bg: #38291F;
+    --color-surface: #782D30;
+    --color-surface-alt: #782D30;
+    --color-text: #F7F3E9;
+    --color-muted: #BFCFD5;
+    --color-border: rgba(247, 243, 233, .35);
+    --color-accent: #DCA6B5;
+    --color-accent-strong: #EDE89E;
+    --color-danger: #DCA6B5;
+    --shadow-sm: 0 2px 8px rgba(0, 0, 0, .2);
 }
 
 /* 03. BASE */

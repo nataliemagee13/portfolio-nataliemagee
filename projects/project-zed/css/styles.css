@@ -22,27 +22,24 @@ html {
 }
 
 :root {
-  --background: #a9d3e6;
-  --stripe: rgba(255, 255, 255, 0.27);
-  --surface: #fffaf2;
-  --surface-soft: #f8f4ec;
-  --ink: #243b4a;
-  --muted: #637986;
-  --accent: #d77f9d;
-  --accent-dark: #a34e71;
-  --accent-soft: #f2c5d1;
-  --outline: #4a8caf;
-  --shadow: rgba(47, 92, 116, 0.22);
-  --card-accent: #79b5cf;
+  --background: #F7F3E9;
+  --stripe: rgba(237, 232, 158, .3);
+  --surface: #F7F3E9;
+  --surface-soft: #EDE89E;
+  --ink: #38291F;
+  --muted: #782D30;
+  --accent: #DCA6B5;
+  --accent-dark: #782D30;
+  --accent-soft: #EDE89E;
+  --outline: #38291F;
+  --shadow: rgba(56, 41, 31, .18);
+  --card-accent: #B3B544;
 }
 
 body {
   align-items: flex-start;
   background-color: var(--background);
-  background-image: linear-gradient(90deg, var(--stripe) 2px, transparent 2px),
-    linear-gradient(0deg, var(--stripe) 2px, transparent 2px),
-    linear-gradient(135deg, rgba(255, 255, 255, 0.1), transparent 35%);
-  background-size: 34px 34px, 34px 34px, 100% 100%;
+  background-image: none;
   color: var(--ink);
   display: flex;
   justify-content: center;
@@ -53,63 +50,67 @@ body {
 }
 
 body[data-mood="happy"] {
-  --background: #f7d99b;
-  --stripe: rgba(255, 255, 255, 0.28);
-  --accent: #e88d9b;
-  --accent-dark: #ad5364;
-  --accent-soft: #f9c9b1;
-  --outline: #bd725c;
-  --card-accent: #e88d9b;
+  --background: #EDE89E;
+  --stripe: rgba(220, 166, 181, .28);
+  --accent: #DCA6B5;
+  --accent-dark: #782D30;
+  --accent-soft: #F7F3E9;
+  --outline: #38291F;
+  --card-accent: #B3B544;
 }
 
 body[data-mood="sad"] {
-  --background: #a9bfd3;
-  --stripe: rgba(255, 255, 255, 0.2);
-  --accent: #8581b5;
-  --accent-dark: #5d5b91;
-  --accent-soft: #c5c5df;
-  --outline: #555c86;
-  --card-accent: #8581b5;
+  --background: #BFCFD5;
+  --stripe: rgba(247, 243, 233, .24);
+  --accent: #782D30;
+  --accent-dark: #38291F;
+  --accent-soft: #EDE89E;
+  --outline: #38291F;
+  --card-accent: #B3B544;
 }
 
 body[data-mood="hype"] {
-  --background: #e89bb2;
-  --stripe: rgba(255, 255, 255, 0.2);
-  --accent: #b9578f;
-  --accent-dark: #75386d;
-  --accent-soft: #f5b6a7;
-  --outline: #75386d;
-  --card-accent: #b9578f;
+  --background: #DCA6B5;
+  --stripe: rgba(247, 243, 233, .24);
+  --accent: #782D30;
+  --accent-dark: #38291F;
+  --accent-soft: #BFCFD5;
+  --outline: #38291F;
+  --card-accent: #B3B544;
 }
 
 body[data-mood="love"] {
-  --background: #edb7bd;
-  --stripe: rgba(255, 255, 255, 0.24);
-  --accent: #c86679;
-  --accent-dark: #984253;
-  --accent-soft: #f6d1c8;
-  --outline: #984253;
-  --card-accent: #c86679;
+  --background: #DCA6B5;
+  --stripe: rgba(237, 232, 158, .3);
+  --accent: #782D30;
+  --accent-dark: #38291F;
+  --accent-soft: #F7F3E9;
+  --outline: #38291F;
+  --card-accent: #B3B544;
 }
 
 body[data-mood="nostalgic"] {
-  --background: #c5d5c5;
-  --stripe: rgba(255, 255, 255, 0.3);
-  --accent: #b58372;
-  --accent-dark: #79594f;
-  --accent-soft: #e7d6c6;
-  --outline: #6d887b;
-  --card-accent: #88a99b;
+  --background: #EDE89E;
+  --stripe: rgba(191, 207, 213, .32);
+  --accent: #782D30;
+  --accent-dark: #38291F;
+  --accent-soft: #BFCFD5;
+  --outline: #38291F;
+  --card-accent: #B3B544;
 }
 
 body[data-mood="revenge"] {
-  --background: #c9909f;
-  --stripe: rgba(255, 255, 255, 0.2);
-  --accent: #a94f70;
-  --accent-dark: #74334f;
-  --accent-soft: #e9b9c4;
-  --outline: #74334f;
-  --card-accent: #a94f70;
+  --background: #782D30;
+  --stripe: rgba(247, 243, 233, .18);
+  --ink: #F7F3E9;
+  --muted: #EDE89E;
+  --surface: #F7F3E9;
+  --surface-soft: #DCA6B5;
+  --accent: #DCA6B5;
+  --accent-dark: #38291F;
+  --accent-soft: #EDE89E;
+  --outline: #F7F3E9;
+  --card-accent: #B3B544;
 }
 
 main {
@@ -252,13 +253,8 @@ button {
 }
 
 select {
-  appearance: none;
+  appearance: auto;
   background-color: var(--surface);
-  background-image: linear-gradient(45deg, transparent 50%, var(--accent-dark) 50%),
-    linear-gradient(135deg, var(--accent-dark) 50%, transparent 50%);
-  background-position: calc(100% - 20px) 50%, calc(100% - 14px) 50%;
-  background-repeat: no-repeat;
-  background-size: 6px 6px, 6px 6px;
   border: 1px solid var(--accent-soft);
   border-radius: 12px;
   color: var(--ink);
@@ -283,9 +279,9 @@ select:focus {
 button {
   background: var(--accent);
   border: 0;
-  border-radius: 999px;
-  box-shadow: 0 5px 0 var(--accent-dark);
-  color: #fff;
+  border-radius: 2px;
+  box-shadow: 0 3px 0 var(--accent-dark);
+  color: var(--paper);
   cursor: pointer;
   font-weight: 700;
   min-height: 50px;
@@ -315,10 +311,10 @@ button:active {
 }
 
 #result {
-  background: linear-gradient(145deg, var(--surface) 0%, var(--surface-soft) 100%);
+  background: var(--surface);
   border: 1px solid var(--card-accent);
-  border-radius: 18px 18px 24px 24px;
-  box-shadow: 0 12px 25px var(--shadow), inset 0 4px 0 var(--card-accent);
+  border-radius: 2px;
+  box-shadow: 0 3px 0 var(--shadow), inset 0 4px 0 var(--card-accent);
   margin-top: 20px;
   padding: 32px 22px 24px;
   position: relative;

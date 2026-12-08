@@ -19,15 +19,15 @@ img {
    2. DESIGN TOKENS
    ========================== */
 :root {
-    --color-bg: #fafafa;
-    --color-surface: #ffffff;
-    --color-surface-alt: #f1f5f9;
-    --color-border: #e5e7eb;
-    --color-text: #1f2937;
-    --color-muted: #6b7280;
-    --color-accent: #047857;
-    --color-featured: #ecfdf5;
-    --color-accent-soft: #d1fae5;
+    --color-bg: #F7F3E9;
+    --color-surface: #F7F3E9;
+    --color-surface-alt: #EDE89E;
+    --color-border: rgba(56, 41, 31, .3);
+    --color-text: #38291F;
+    --color-muted: #782D30;
+    --color-accent: #782D30;
+    --color-featured: #BFCFD5;
+    --color-accent-soft: #DCA6B5;
 
     --space-sm: 0.5rem;
     --space-md: 1rem;
