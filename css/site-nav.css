@@ -1,0 +1,41 @@
+.portfolio-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1.5rem;
+    width: min(100%, 86rem);
+    margin: 0 auto 1.5rem;
+    padding: 1rem 0;
+    border-bottom: 1px solid rgba(121, 80, 63, .28);
+    color: #79503f;
+    font-family: 'DM Sans', Arial, sans-serif;
+}
+.portfolio-header .wordmark {
+    flex: 0 0 auto;
+    color: #79503f;
+    font-family: 'Cormorant Garamond', Georgia, serif;
+    font-size: 1.65rem;
+    text-decoration: none;
+}
+.portfolio-header .wordmark span { color: #b78c74; }
+.portfolio-nav {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: flex-end;
+    gap: .75rem 1.5rem;
+}
+.portfolio-nav a {
+    color: #79503f;
+    font-size: .7rem;
+    letter-spacing: .1em;
+    text-decoration: none;
+    text-transform: uppercase;
+}
+.portfolio-nav a:hover,
+.portfolio-nav a[aria-current="page"] { color: #b78c74; }
+.portfolio-header a:focus-visible { outline: 2px solid #79503f; outline-offset: 4px; }
+@media (max-width: 560px) {
+    .portfolio-header { align-items: flex-start; flex-direction: column; gap: .7rem; }
+    .portfolio-nav { justify-content: flex-start; gap: .65rem 1rem; }
+    .portfolio-nav a { font-size: .62rem; }
+}

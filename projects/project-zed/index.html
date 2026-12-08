@@ -5,10 +5,14 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Swiftie Song Finder</title>
   <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="../../css/site-nav.css">
   <script src="js/app.js" defer></script>
 </head>
 <body>
-  <a class="back-link" href="../../index.html">&larr; Back to portfolio</a>
+  <header class="portfolio-header">
+    <a href="../../index.html" class="wordmark" aria-label="Natalie Magee, About Me">NM<span>.</span></a>
+    <nav class="portfolio-nav" aria-label="Primary navigation"><a href="../../index.html">About Me</a><a href="../../resume.html">Résumé</a><a href="../../work.html" aria-current="page">Work Samples</a><a href="../../contact.html">Contact Me</a></nav>
+  </header>
   <main>
     <div class="bracelet" aria-hidden="true">
       <span>S</span><span>W</span><span>I</span><span>F</span><span>T</span><span>I</span><span>E</span>
@@ -43,7 +47,7 @@
       <p class="album-line">from <span id="song-album"></span></p>
       <div class="result-actions">
         <button id="save-favorite-btn" type="button">Save to favorites</button>
-        <a id="spotify-link" href="#" target="_blank" rel="noopener">Listen on Spotify</a>
+        <a id="spotify-link" target="_blank" rel="noopener">Listen on Spotify</a>
         <div class="share-action">
           <button id="share-song-btn" type="button" aria-describedby="share-hint">Share my song</button>
           <small id="share-hint" class="share-hint">Copies a ready-to-share message</small>
